@@ -1,0 +1,15 @@
+Salon | App | Google | Ecart
+------------------------------------------------------------
+Dentelle beauté | 10 | 118 | 108  ⚠️ ECART
+ELAMIRA DANIA | 11 | 51 | 40  ⚠️ ECART
+Emerya Sidi Yahia | 11 | 814 | 803  ⚠️ ECART
+Glam Ladies | 10 | N/A (Glam Ladies salon beauté Alger - Google Maps) | ?
+Institut de beauté syphax | 2 | N/A (Institut de beauté syphax Alger - Google Maps) | ?
+Maison de Joelle | 9 | 267 | 258  ⚠️ ECART
+Pristine beauty salon | 10 | 35 | 25  ⚠️ ECART
+Queen Khadidja beauty | 0 | 16 | 16  ⚠️ ECART
+Salon d'Art | 3 | 18 | 15  ⚠️ ECART
+Salon De Coiffure El Ahlem | 1 | 5 | 4  ⚠️ ECART
+Salon De Coiffure Zouina | 2 | 40 | 38  ⚠️ ECART
+salon katia | 2 | 40 | 38  ⚠️ ECART
+The Hair Spot Beauty Salon | 9 | 94 | 85  ⚠️ ECART

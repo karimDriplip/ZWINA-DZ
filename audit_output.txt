@@ -1,0 +1,15 @@
+Salon | App | Google | Ecart
+------------------------------------------------------------
+Dentelle beauté | 0 | N/A (Dentelle beauté - Google Maps) | ?
+ELAMIRA DANIA | 11 | N/A (ELAMIRA DANIA - Google Maps) | ?
+Emerya Sidi Yahia | 11 | 814 | 803  ⚠️ ECART
+Glam Ladies | 10 | 52 | 42  ⚠️ ECART
+Institut de beauté syphax | 2 | N/A (Institut de beauté syphax - Google Maps) | ?
+Maison de Joelle | 9 | 267 | 258  ⚠️ ECART
+Pristine beauty salon | 10 | 35 | 25  ⚠️ ECART
+Queen Khadidja beauty | 0 | N/A (Salon de coiffure khadidja - Google Maps) | ?
+Salon d'Art | 3 | N/A (Salon de coiffure - Salon d'Art - Google Maps) | ?
+Salon De Coiffure El Ahlem | 1 | 5 | 4  ⚠️ ECART
+Salon De Coiffure Zouina | 2 | N/A (Salon De Coiffure Zouina - Google Maps) | ?
+salon katia | 2 | N/A (salon de coiffure katia - Google Maps) | ?
+The Hair Spot Beauty Salon | 9 | 94 | 85  ⚠️ ECART
